@@ -1,7 +1,7 @@
 {
   "total_posts": 411,
   "posts_today": 0,
-  "last_post_date": "2026-12-30",
+  "last_post_date": "2026-12-31",
   "formats_used": {
     "case_study": 65,
     "deep_dive": 42,
@@ -51,11 +51,6 @@
     "www.udacity.com": 4
   },
   "errors": [
-    {
-      "date": "2026-12-15",
-      "time": "2026-12-15T02:27:49.657266+00:00",
-      "error": "No post_id returned"
-    },
     {
       "date": "2026-12-15",
       "time": "2026-12-15T08:50:27.695779+00:00",
@@ -299,6 +294,11 @@
     {
       "date": "2026-12-30",
       "time": "2026-12-30T18:39:14.820320+00:00",
+      "error": "No post_id returned"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "2026-12-31T11:29:19.475324+00:00",
       "error": "No post_id returned"
     }
   ],
